@@ -1,1 +1,1 @@
-{"name":"ma-cagnotte","private":true,"engines":{"node":">=22.13"},"scripts":{"start":"node --env-file=.env server.js"},"dependencies":{"fedapay":"^1"}}
+{"name":"ma-cagnotte","private":true,"engines":{"node":"22.x"},"scripts":{"start":"node --env-file=.env local.js"},"dependencies":{"fedapay":"^1","mysql2":"^3"}}
